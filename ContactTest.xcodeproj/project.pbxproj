@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		14D786952E44F41B008B440B /* PhoneNumberKit in Frameworks */ = {isa = PBXBuildFile; productRef = 14D786942E44F41B008B440B /* PhoneNumberKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		14D7867B2E44F1EF008B440B /* ContactTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ContactTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				14D786952E44F41B008B440B /* PhoneNumberKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 			);
 			name = ContactTest;
 			packageProductDependencies = (
+				14D786942E44F41B008B440B /* PhoneNumberKit */,
 			);
 			productName = ContactTest;
 			productReference = 14D7867B2E44F1EF008B440B /* ContactTest.app */;
@@ -107,6 +113,9 @@
 			);
 			mainGroup = 14D786722E44F1EF008B440B;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				14D786932E44F41B008B440B /* XCRemoteSwiftPackageReference "PhoneNumberKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 14D7867C2E44F1EF008B440B /* Products */;
 			projectDirPath = "";
@@ -335,6 +344,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		14D786932E44F41B008B440B /* XCRemoteSwiftPackageReference "PhoneNumberKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/marmelroy/PhoneNumberKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.1.4;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		14D786942E44F41B008B440B /* PhoneNumberKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 14D786932E44F41B008B440B /* XCRemoteSwiftPackageReference "PhoneNumberKit" */;
+			productName = PhoneNumberKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 14D786732E44F1EF008B440B /* Project object */;
 }
